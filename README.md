@@ -6,6 +6,19 @@ shown as it came out: **9 ended ahead after costs and 16 lost money.**
 > **Education only. Not financial advice. Use at your own risk.** Trading futures carries a substantial risk of loss.
 > We do not claim any of these strategies is profitable. Many prop firms ban automated trading: check your firm's rules first.
 
+**Website: [vortexfuturestradelab.com](https://vortexfuturestradelab.com/)**
+
+Free tools and guides on the site:
+
+- [Prop firm Monte Carlo calculator](https://vortexfuturestradelab.com/prop-firm-monte-carlo.html): estimate your chance of passing an evaluation
+- [Consistency rule, drawdown and position size calculator](https://vortexfuturestradelab.com/prop-firm-consistency-calculator.html)
+- [Trailing drawdown panel for NinjaTrader 8](https://vortexfuturestradelab.com/drawdown-panel.html)
+- [Prop firm list](https://vortexfuturestradelab.com/prop-firm-list.html)
+- [Free footprint chart for NinjaTrader 8](https://vortexfuturestradelab.com/ninjatrader-8-footprint-chart-free.html)
+- [How to copy trades between NinjaTrader accounts](https://vortexfuturestradelab.com/copy-trades-between-ninjatrader-accounts.html)
+
+Paid tool from the same site: [Mirror Deck](https://vortexfuturestradelab.com/mirrordeck.html), a NinjaTrader 8 trade copier with a 7-day trial.
+
 ## Results
 
 | Strategy (source code) | Net after costs | Profit factor | Trades | Details |
