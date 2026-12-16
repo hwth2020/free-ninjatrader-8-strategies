@@ -24,6 +24,14 @@ Copy trades from one account to several, with an account dashboard. [Mirror Deck
 - [Video: demo on simulated accounts](https://youtu.be/Q8i_Rq_nm3E)
 - [Video: live trade copy on simulated accounts](https://youtu.be/n_xZtS6J2Do)
 
+## Mirror Deck Rotator: rotate trades across accounts (paid, 7-day trial)
+
+Sends each new trade to the next account in turn. **Some prop firms may not allow this: check your firm's rules first.**
+[Mirror Deck Rotator page](https://vortexfuturestradelab.com/mirror-deck-rotator.html)
+
+- [Account rotation explained, with firm rules](https://vortexfuturestradelab.com/prop-firm-account-rotation-strategy.html)
+- [Video: rotate trades across accounts](https://youtu.be/BKA8_QnDaQM)
+
 ## TapePrint: footprint chart for NinjaTrader 8
 
 TapePrint Lite is free; TapePrint Pro is paid. [TapePrint page](https://vortexfuturestradelab.com/tapeprint.html)
