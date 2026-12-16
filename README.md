@@ -19,6 +19,18 @@ Free tools and guides on the site:
 
 Paid tool from the same site: [Mirror Deck](https://vortexfuturestradelab.com/mirrordeck.html), a NinjaTrader 8 trade copier with a 7-day trial.
 
+## Videos
+
+YouTube channel: [@VortexFuturesTradeLab](https://www.youtube.com/@VortexFuturesTradeLab)
+
+- [I tested 25 famous NinjaTrader strategies: 16 lost money](https://youtu.be/HzhFDaXSAOo)
+- [Opening range breakout on MNQ: 5-year backtest](https://youtu.be/lJCMfm1dD50)
+- [Keltner channel strategy: 5-year test](https://youtu.be/8zs9uYpc-9c)
+- [Prior-day high/low breakout: 5-year test](https://youtu.be/24DuAmkOe4s)
+- [Can you backtest in NinjaTrader 8 for free?](https://youtu.be/zYTYf2nEtTM)
+- [Would a free strategy pass an Apex 50K evaluation?](https://youtu.be/mVH4XW6g-v8)
+- [Free drawdown panel for NinjaTrader 8](https://youtu.be/sUtJJ2uNArw)
+
 ## Results
 
 | Strategy (source code) | Net after costs | Profit factor | Trades | Details |
