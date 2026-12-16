@@ -17,7 +17,21 @@ Free tools and guides on the site:
 - [Free footprint chart for NinjaTrader 8](https://vortexfuturestradelab.com/ninjatrader-8-footprint-chart-free.html)
 - [How to copy trades between NinjaTrader accounts](https://vortexfuturestradelab.com/copy-trades-between-ninjatrader-accounts.html)
 
-Paid tool from the same site: [Mirror Deck](https://vortexfuturestradelab.com/mirrordeck.html), a NinjaTrader 8 trade copier with a 7-day trial.
+## Mirror Deck: NinjaTrader 8 trade copier (paid, 7-day trial)
+
+Copy trades from one account to several, with an account dashboard. [Mirror Deck page](https://vortexfuturestradelab.com/mirrordeck.html)
+
+- [Video: demo on simulated accounts](https://youtu.be/Q8i_Rq_nm3E)
+- [Video: live trade copy on simulated accounts](https://youtu.be/n_xZtS6J2Do)
+
+## TapePrint: footprint chart for NinjaTrader 8
+
+TapePrint Lite is free; TapePrint Pro is paid. [TapePrint page](https://vortexfuturestradelab.com/tapeprint.html)
+
+- [Footprint without Order Flow+: setup guide](https://vortexfuturestradelab.com/ninjatrader-8-footprint-without-order-flow-plus.html)
+- [Footprint cumulative delta explained](https://vortexfuturestradelab.com/footprint-cumulative-delta-ninjatrader-8.html)
+- [Video: TapePrint demo](https://youtu.be/LHbg15OPivM)
+- [Video: free footprint chart setup](https://youtu.be/k1yhUZJuGCs)
 
 ## Videos
 
